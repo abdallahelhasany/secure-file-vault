@@ -30,3 +30,5 @@ Thumbs.db
 /storage/logs
 /storage/app/vault/*
 !/storage/app/vault/.gitignore
+.vercel
+.env*

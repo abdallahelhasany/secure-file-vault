@@ -40,7 +40,7 @@ The stylesheet is a hand-written, already built file at `public/css/app.css`. Th
 
 ## Tests
 
-47 feature tests cover owner versus stranger, user and role grants, view versus download levels, expired, revoked and exhausted links, the download limit, the single last slot claim, wrong then right passphrase, throttling, denied access logging, the activity page, and that a guessed URL cannot reach the private disk.
+61 tests cover owner versus stranger, user and role grants, view versus download levels, expired, revoked and exhausted links, the download limit, the single last slot claim, wrong then right passphrase, throttling, denied access logging, the activity page, and that a guessed URL cannot reach the private disk. Unit tests pin the link status order (revoked, then expired, then used up) and the filename scrubbing that keeps the original name from carrying a path or a line break.
 
 ## Honest limits
 
